@@ -1,4 +1,4 @@
-#include <Servo.h>. 
+#include <Servo.h>
 // Defines Tirg and Echo pins of the Ultrasonic Sensor
 const int trigPin = 10;
 const int echoPin = 11;
